@@ -1,0 +1,104 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #f0f2f5;
+}
+
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    background: white;
+    min-height: 100vh;
+}
+
+.header {
+    background: #2c3e50;
+    color: white;
+    padding: 15px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+#set-dir-btn {
+    padding: 10px 20px;
+    background: #27ae60;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 1em;
+}
+
+#set-dir-btn:hover {
+    background: #229954;
+}
+
+#current-path {
+    flex: 1;
+    font-family: monospace;
+    font-size: 0.9em;
+}
+
+#tree-container {
+    padding: 20px;
+    max-height: 70vh;
+    overflow-y: auto;
+}
+
+#status {
+    padding: 10px 20px;
+    color: #27ae60;
+    font-family: monospace;
+    min-height: 20px;
+}
+
+.tree-item {
+    padding: 8px 10px;
+    cursor: pointer;
+    user-select: none;
+    border-radius: 3px;
+    transition: background 0.1s;
+    display: flex;
+    align-items: center;
+}
+
+.tree-item:hover {
+    background: #ecf0f1;
+}
+
+.tree-item.selected {
+    background: #3498db;
+    color: white;
+}
+
+.tree-item.folder {
+    font-weight: bold;
+    color: #2c3e50;
+}
+
+.tree-item.file {
+    color: #555;
+    margin-left: 20px;
+}
+
+.toggle {
+    display: inline-block;
+    width: 20px;
+    text-align: center;
+    margin-right: 5px;
+}
+
+.tree-children {
+    margin-left: 10px;
+}
+
+.tree-children.hidden {
+    display: none;
+}

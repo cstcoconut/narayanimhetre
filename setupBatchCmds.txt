@@ -1,0 +1,11 @@
+@echo off
+echo Installing Bun dependencies...
+bun install
+echo.
+echo Setup complete!
+echo.
+echo To start the server, run:
+echo   bun run server.ts
+echo.
+echo Then open http://localhost:3000 in your browser
+pause
